@@ -14,7 +14,6 @@ from pis_sales.models import SalesHistory
 from pis_product.forms import PurchasedProductForm, ExtraItemForm, StockOutForm
 from pis_sales.forms import BillingForm
 from pis_com.forms import CustomerForm
-from pis_com.models import Customer
 from pis_ledger.models import Ledger
 from pis_ledger.forms import LedgerForm
 

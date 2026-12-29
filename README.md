@@ -20,8 +20,8 @@ Designed by [Partum Solutions](http://partumsolutions.com) (Startup in Quetta, P
 
 ## Tech Stack
 
-- **Python**: 3.12
-- **Django**: 5.1
+- **Python**: 3.15
+- **Django**: 6.1
 - **Database**: SQLite (dev) / PostgreSQL (Docker)
 - **Frontend**: Django Templates + jQuery
 
@@ -71,7 +71,7 @@ cd partum_inventory
 2. Create and activate a virtual environment:
 
 ```bash
-python3.12 -m venv .venv
+python3.15 -m venv .venv
 source .venv/bin/activate
 ```
 
